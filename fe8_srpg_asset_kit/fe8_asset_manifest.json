@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.3.0-local-srpg",
-  "buildTimestamp": 1798203487,
+  "buildTimestamp": 1798274396,
   "cdnBase": "./",
   "localOnlyPolicy": true,
   "creditsFile": "credits.json",
@@ -1762,11 +1762,11 @@
         "moveSheet": 32,
         "focusStrip": 32
       },
-      "sourceKind": "rule",
-      "sourceStand": "Lords - Vanilla and Custom\\Great Lord (F) Eirika Sword {IS}-stand.png",
-      "sourceWalk": "Lords - Vanilla and Custom\\Great Lord (F) Eirika Sword {IS}-walk.png",
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Great Lord (M) Ephraim Sword {milom}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Great Lord (M) Ephraim Sword {milom}-walk.png",
       "authors": [
-        "IS"
+        "milom"
       ],
       "hasNativeMove": true,
       "files": {
@@ -2897,6 +2897,485 @@
         "focusStripEnemy": "map_sprites/extra_class_020/focus_strip_enemy.webp"
       },
       "archetypeHint": "dark_prince_stand"
+    },
+    "brawler_unarmed": {
+      "classId": "brawler_unarmed",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 24,
+        "idleStrip": 24,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Boxer (M) {ShadowAllyX}-stand.png",
+      "sourceWalk": "Boxer (M) {ShadowAllyX}-walk.png",
+      "authors": [
+        "ShadowAllyX"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/brawler_unarmed/icon_ally.webp",
+        "iconEnemy": "map_sprites/brawler_unarmed/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/brawler_unarmed/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/brawler_unarmed/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/brawler_unarmed/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/brawler_unarmed/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/brawler_unarmed/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/brawler_unarmed/focus_strip_enemy.webp"
+      }
+    },
+    "war_master": {
+      "classId": "war_master",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 24,
+        "idleStrip": 24,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Boxer (M) Bald {ShadowAllyX}-stand.png",
+      "sourceWalk": "Boxer (M) Bald {ShadowAllyX}-walk.png",
+      "authors": [
+        "ShadowAllyX"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/war_master/icon_ally.webp",
+        "iconEnemy": "map_sprites/war_master/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/war_master/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/war_master/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/war_master/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/war_master/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/war_master/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/war_master/focus_strip_enemy.webp"
+      }
+    },
+    "brawler_f": {
+      "classId": "brawler_f",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Brawler (F) Claw {Dora Drago}-stand.png",
+      "sourceWalk": "Brawler (F) Claw {Dora Drago}-walk.png",
+      "authors": [
+        "Dora Drago"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/brawler_f/icon_ally.webp",
+        "iconEnemy": "map_sprites/brawler_f/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/brawler_f/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/brawler_f/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/brawler_f/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/brawler_f/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/brawler_f/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/brawler_f/focus_strip_enemy.webp"
+      }
+    },
+    "grappler": {
+      "classId": "grappler",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Grappler (F) Claw {Dora Drago}-stand.png",
+      "sourceWalk": "Grappler (F) Claw {Dora Drago}-walk.png",
+      "authors": [
+        "Dora Drago"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/grappler/icon_ally.webp",
+        "iconEnemy": "map_sprites/grappler/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/grappler/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/grappler/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/grappler/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/grappler/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/grappler/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/grappler/focus_strip_enemy.webp"
+      }
+    },
+    "thief_ex": {
+      "classId": "thief_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_ex",
+      "sourceStand": "Custom _ Edited - Final Fantasy I Customs - Thief & Ninja - Thief (Fire Emblem GBA-Style).png",
+      "sourceWalk": "Custom _ Edited - Final Fantasy I Customs - Thief & Ninja - Thief (Fire Emblem GBA-Style).png",
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/thief_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/thief_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/thief_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/thief_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/thief_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/thief_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/thief_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/thief_ex/focus_strip_enemy.webp"
+      }
+    },
+    "warrior_ex": {
+      "classId": "warrior_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_ex",
+      "sourceStand": "Custom _ Edited - Final Fantasy I Customs - Warrior _ Fighter & Knight - Warrior (Fire Emblem GBA-Style).png",
+      "sourceWalk": "Custom _ Edited - Final Fantasy I Customs - Warrior _ Fighter & Knight - Warrior (Fire Emblem GBA-Style).png",
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/warrior_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/warrior_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/warrior_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/warrior_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/warrior_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/warrior_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/warrior_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/warrior_ex/focus_strip_enemy.webp"
+      }
+    },
+    "holy_paladin_ex": {
+      "classId": "holy_paladin_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Knight Lord (M) Brave Eliwood (ZoramineFae, UltraFenix)-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Knight Lord (M) Brave Eliwood (ZoramineFae, UltraFenix)-walk.png",
+      "authors": [],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/holy_paladin_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/holy_paladin_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/holy_paladin_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/holy_paladin_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/holy_paladin_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/holy_paladin_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/holy_paladin_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/holy_paladin_ex/focus_strip_enemy.webp"
+      }
+    },
+    "hero_sovereign_ex": {
+      "classId": "hero_sovereign_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Great Lord (M) T2 Hector Dual-Sword {TytheBub}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Great Lord (M) T2 Hector Dual-Sword {TytheBub}-walk.png",
+      "authors": [
+        "TytheBub"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/hero_sovereign_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/hero_sovereign_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/hero_sovereign_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/hero_sovereign_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/hero_sovereign_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/hero_sovereign_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/hero_sovereign_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/hero_sovereign_ex/focus_strip_enemy.webp"
+      }
+    },
+    "eastern_sword_god_ex": {
+      "classId": "eastern_sword_god_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 24,
+        "idleStrip": 24,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Blade Lord (F) Lyn Sword {IS}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Blade Lord (F) Lyn Sword {IS}-walk.png",
+      "authors": [
+        "IS"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/eastern_sword_god_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/eastern_sword_god_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/eastern_sword_god_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/eastern_sword_god_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/eastern_sword_god_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/eastern_sword_god_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/eastern_sword_god_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/eastern_sword_god_ex/focus_strip_enemy.webp"
+      }
+    },
+    "warlord_ex": {
+      "classId": "warlord_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Great Lord (M) Hector-Chain Axe Axe {Aruka, Kenpuhu}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Great Lord (M) Hector-Chain Axe Axe {Aruka, Kenpuhu}-walk.png",
+      "authors": [
+        "Aruka",
+        "Kenpuhu"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/warlord_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/warlord_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/warlord_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/warlord_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/warlord_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/warlord_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/warlord_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/warlord_ex/focus_strip_enemy.webp"
+      }
+    },
+    "marksman_ex": {
+      "classId": "marksman_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Blade Lord (F) Brave Lyn Bow {StreetHero}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Blade Lord (F) Brave Lyn Bow {StreetHero}-walk.png",
+      "authors": [
+        "StreetHero"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/marksman_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/marksman_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/marksman_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/marksman_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/marksman_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/marksman_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/marksman_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/marksman_ex/focus_strip_enemy.webp"
+      }
+    },
+    "archsage_ex": {
+      "classId": "archsage_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Mage Lord (M) Eliwood {TyTheBub}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Mage Lord (M) Eliwood {TyTheBub}-walk.png",
+      "authors": [
+        "TyTheBub"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/archsage_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/archsage_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/archsage_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/archsage_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/archsage_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/archsage_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/archsage_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/archsage_ex/focus_strip_enemy.webp"
+      }
+    },
+    "sword_saint_ex": {
+      "classId": "sword_saint_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Lord (M) Marth Roy v1 Sword {Dominus_Vobiscum}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Lord (M) Marth Roy v1 Sword {Dominus_Vobiscum}-walk.png",
+      "authors": [
+        "Dominus_Vobiscum"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/sword_saint_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/sword_saint_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/sword_saint_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/sword_saint_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/sword_saint_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/sword_saint_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/sword_saint_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/sword_saint_ex/focus_strip_enemy.webp"
+      }
+    },
+    "spear_emperor_ex": {
+      "classId": "spear_emperor_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Lord (F) Ephraim Lance {SamirPlayz}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Lord (F) Ephraim Lance {SamirPlayz}-walk.png",
+      "authors": [
+        "SamirPlayz"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/spear_emperor_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/spear_emperor_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/spear_emperor_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/spear_emperor_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/spear_emperor_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/spear_emperor_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/spear_emperor_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/spear_emperor_ex/focus_strip_enemy.webp"
+      }
+    },
+    "bow_sovereign_ex": {
+      "classId": "bow_sovereign_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 24,
+        "idleStrip": 24,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "lord_ex_v3",
+      "sourceStand": "Lords - Vanilla and Custom/Great Lord (F) Eirika Sniper Bow {ArcaneEli}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom/Great Lord (F) Eirika Sniper Bow {ArcaneEli}-walk.png",
+      "authors": [
+        "ArcaneEli"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/bow_sovereign_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/bow_sovereign_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/bow_sovereign_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/bow_sovereign_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/bow_sovereign_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/bow_sovereign_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/bow_sovereign_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/bow_sovereign_ex/focus_strip_enemy.webp"
+      }
     }
   },
   "portraitArchetypes": [
@@ -6246,6 +6725,79 @@
         7
       ],
       "authors": []
+    },
+    "thief_ex": {
+      "classId": "thief_ex",
+      "file": "closeup_anims/thief_ex.webp",
+      "frameSize": [
+        240,
+        136
+      ],
+      "frameCount": 14,
+      "idle": [
+        0
+      ],
+      "attack": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "crit": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0
+      ],
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ]
+    },
+    "warrior_ex": {
+      "classId": "warrior_ex",
+      "file": "closeup_anims/warrior_ex.webp",
+      "frameSize": [
+        240,
+        136
+      ],
+      "frameCount": 15,
+      "idle": [
+        0
+      ],
+      "attack": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "crit": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        0
+      ],
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ]
     }
   },
   "bgmTracks": [
