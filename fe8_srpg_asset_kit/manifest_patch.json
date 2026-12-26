@@ -1,0 +1,271 @@
+{
+  "classSprites": {
+    "brawler_unarmed": {
+      "classId": "brawler_unarmed",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 24,
+        "idleStrip": 24,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Boxer (M) {ShadowAllyX}-stand.png",
+      "sourceWalk": "Boxer (M) {ShadowAllyX}-walk.png",
+      "authors": [
+        "ShadowAllyX"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/brawler_unarmed/icon_ally.webp",
+        "iconEnemy": "map_sprites/brawler_unarmed/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/brawler_unarmed/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/brawler_unarmed/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/brawler_unarmed/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/brawler_unarmed/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/brawler_unarmed/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/brawler_unarmed/focus_strip_enemy.webp"
+      }
+    },
+    "war_master": {
+      "classId": "war_master",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 24,
+        "idleStrip": 24,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Boxer (M) Bald {ShadowAllyX}-stand.png",
+      "sourceWalk": "Boxer (M) Bald {ShadowAllyX}-walk.png",
+      "authors": [
+        "ShadowAllyX"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/war_master/icon_ally.webp",
+        "iconEnemy": "map_sprites/war_master/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/war_master/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/war_master/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/war_master/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/war_master/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/war_master/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/war_master/focus_strip_enemy.webp"
+      }
+    },
+    "brawler_f": {
+      "classId": "brawler_f",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Brawler (F) Claw {Dora Drago}-stand.png",
+      "sourceWalk": "Brawler (F) Claw {Dora Drago}-walk.png",
+      "authors": [
+        "Dora Drago"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/brawler_f/icon_ally.webp",
+        "iconEnemy": "map_sprites/brawler_f/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/brawler_f/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/brawler_f/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/brawler_f/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/brawler_f/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/brawler_f/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/brawler_f/focus_strip_enemy.webp"
+      }
+    },
+    "grappler": {
+      "classId": "grappler",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_pack",
+      "sourceStand": "Grappler (F) Claw {Dora Drago}-stand.png",
+      "sourceWalk": "Grappler (F) Claw {Dora Drago}-walk.png",
+      "authors": [
+        "Dora Drago"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/grappler/icon_ally.webp",
+        "iconEnemy": "map_sprites/grappler/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/grappler/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/grappler/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/grappler/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/grappler/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/grappler/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/grappler/focus_strip_enemy.webp"
+      }
+    },
+    "thief_ex": {
+      "classId": "thief_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_ex",
+      "sourceStand": "Custom _ Edited - Final Fantasy I Customs - Thief & Ninja - Thief (Fire Emblem GBA-Style).png",
+      "sourceWalk": "Custom _ Edited - Final Fantasy I Customs - Thief & Ninja - Thief (Fire Emblem GBA-Style).png",
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/thief_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/thief_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/thief_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/thief_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/thief_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/thief_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/thief_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/thief_ex/focus_strip_enemy.webp"
+      }
+    },
+    "warrior_ex": {
+      "classId": "warrior_ex",
+      "displayName": null,
+      "frameSize": [
+        32,
+        32
+      ],
+      "anchorMode": "tile_centered_2x",
+      "stripFeetY": {
+        "icon": 32,
+        "idleStrip": 32,
+        "moveSheet": 32,
+        "focusStrip": 32
+      },
+      "sourceKind": "custom_ex",
+      "sourceStand": "Custom _ Edited - Final Fantasy I Customs - Warrior _ Fighter & Knight - Warrior (Fire Emblem GBA-Style).png",
+      "sourceWalk": "Custom _ Edited - Final Fantasy I Customs - Warrior _ Fighter & Knight - Warrior (Fire Emblem GBA-Style).png",
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ],
+      "hasNativeMove": true,
+      "files": {
+        "iconAlly": "map_sprites/warrior_ex/icon_ally.webp",
+        "iconEnemy": "map_sprites/warrior_ex/icon_enemy.webp",
+        "idleStripAlly": "map_sprites/warrior_ex/idle_strip_ally.webp",
+        "idleStripEnemy": "map_sprites/warrior_ex/idle_strip_enemy.webp",
+        "moveSheetAlly": "map_sprites/warrior_ex/move_sheet_ally.webp",
+        "moveSheetEnemy": "map_sprites/warrior_ex/move_sheet_enemy.webp",
+        "focusStripAlly": "map_sprites/warrior_ex/focus_strip_ally.webp",
+        "focusStripEnemy": "map_sprites/warrior_ex/focus_strip_enemy.webp"
+      }
+    }
+  },
+  "closeupAnims": {
+    "thief_ex": {
+      "classId": "thief_ex",
+      "file": "closeup_anims/thief_ex.webp",
+      "frameSize": [
+        240,
+        136
+      ],
+      "frameCount": 14,
+      "idle": [
+        0
+      ],
+      "attack": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "crit": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0
+      ],
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ]
+    },
+    "warrior_ex": {
+      "classId": "warrior_ex",
+      "file": "closeup_anims/warrior_ex.webp",
+      "frameSize": [
+        240,
+        136
+      ],
+      "frameCount": 15,
+      "idle": [
+        0
+      ],
+      "attack": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "crit": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        0
+      ],
+      "authors": [
+        "SpriterTrooper / littlespriter"
+      ]
+    }
+  }
+}
