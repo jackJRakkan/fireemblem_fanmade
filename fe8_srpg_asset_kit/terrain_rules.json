@@ -1,0 +1,114 @@
+{
+  ".": {
+    "name": "Đồng bằng",
+    "def": 0,
+    "res": 0,
+    "avo": 0,
+    "heal": 0,
+    "cost": {
+      "infantry": 1,
+      "armored": 1,
+      "cavalry": 1,
+      "flier": 1,
+      "mage": 1
+    }
+  },
+  "F": {
+    "name": "Rừng cây",
+    "def": 1,
+    "res": 0,
+    "avo": 20,
+    "heal": 0,
+    "cost": {
+      "infantry": 2,
+      "armored": 2,
+      "cavalry": 3,
+      "flier": 1,
+      "mage": 2
+    }
+  },
+  "M": {
+    "name": "Núi cao",
+    "def": 2,
+    "res": 1,
+    "avo": 30,
+    "heal": 0,
+    "cost": {
+      "infantry": 4,
+      "armored": 99,
+      "cavalry": 99,
+      "flier": 1,
+      "mage": 4
+    }
+  },
+  "~": {
+    "name": "Sông nước",
+    "def": 0,
+    "res": 0,
+    "avo": 10,
+    "heal": 0,
+    "cost": {
+      "infantry": 99,
+      "armored": 99,
+      "cavalry": 99,
+      "flier": 1,
+      "mage": 99
+    }
+  },
+  "B": {
+    "name": "Cầu",
+    "def": 0,
+    "res": 0,
+    "avo": 0,
+    "heal": 0,
+    "cost": {
+      "infantry": 1,
+      "armored": 1,
+      "cavalry": 1,
+      "flier": 1,
+      "mage": 1
+    }
+  },
+  "T": {
+    "name": "Pháo đài",
+    "def": 2,
+    "res": 2,
+    "avo": 20,
+    "heal": 20,
+    "cost": {
+      "infantry": 2,
+      "armored": 2,
+      "cavalry": 2,
+      "flier": 1,
+      "mage": 2
+    }
+  },
+  "#": {
+    "name": "Tường chắn",
+    "def": 0,
+    "res": 0,
+    "avo": 0,
+    "heal": 0,
+    "cost": {
+      "infantry": 99,
+      "armored": 99,
+      "cavalry": 99,
+      "flier": 99,
+      "mage": 99
+    }
+  },
+  "S": {
+    "name": "Thành môn / Vương tọa",
+    "def": 3,
+    "res": 3,
+    "avo": 30,
+    "heal": 20,
+    "cost": {
+      "infantry": 1,
+      "armored": 1,
+      "cavalry": 1,
+      "flier": 1,
+      "mage": 1
+    }
+  }
+}

@@ -1,0 +1,1068 @@
+{
+  "note": "Asset FE8 và sprite cộng đồng chỉ dùng cục bộ, không phân phối công khai hay nhúng vào card chia sẻ.",
+  "uniqueAuthors": [
+    "7743",
+    "Agro",
+    "Alice",
+    "ArcherBias",
+    "Ayr",
+    "Cygnus",
+    "Cynon",
+    "DarkJaden",
+    "Der",
+    "Eden",
+    "Exca",
+    "F2E",
+    "Fenreir",
+    "Garytop",
+    "Glaceo",
+    "IS",
+    "Kanna",
+    "Klokinator FE-Repo-Music Community",
+    "Knabepicer",
+    "LaurentLacroix",
+    "Lenh",
+    "Lonkfromcalifornia",
+    "MeatofJustice",
+    "MeatOfJustice",
+    "Melia",
+    "MeteorSR23",
+    "Momin",
+    "NickT",
+    "Norikins",
+    "Nuramon",
+    "Pikmin",
+    "Plant Academy",
+    "Plant_Academy",
+    "SadPoro",
+    "Seliost1",
+    "Sephie",
+    "Siuloir",
+    "Spoon_Rhythm",
+    "SSHX",
+    "Stephano",
+    "Stitch",
+    "TBA",
+    "Teelvade",
+    "TheGreatNothing",
+    "tiltowait",
+    "UltraFenix",
+    "Wasdye",
+    "WAve",
+    "Zane",
+    "ZessDynamite"
+  ],
+  "classSprites": {
+    "myrmidon": {
+      "sourceStand": "Infantry - (Swd) Myrms and Swordmasters\\Myrmidon (M) Sword {IS}-stand.png",
+      "sourceWalk": "Infantry - (Swd) Myrms and Swordmasters\\Myrmidon (M) Sword {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "soldier_lance": {
+      "sourceStand": "Infantry - (Lnc) Soldiers, Halberdiers\\Soldier (M) Lance {IS}-stand.png",
+      "sourceWalk": "Infantry - (Lnc) Soldiers, Halberdiers\\Soldier (M) Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "fighter_axe": {
+      "sourceStand": "Infantry - (Axe) Fighters and Warriors\\Fighter (M) Axe {IS}-stand.png",
+      "sourceWalk": "Infantry - (Axe) Fighters and Warriors\\Fighter (M) Axe {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "archer": {
+      "sourceStand": "Infantry - (Bow) Archers and Hunters\\Archer (F) {IS}-stand.png",
+      "sourceWalk": "Infantry - (Bow) Archers and Hunters\\Archer (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "mage_novice": {
+      "sourceStand": "Magi - Nature-Type\\Mage (F) {IS}-stand.png",
+      "sourceWalk": "Magi - Nature-Type\\Mage (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "sword_cavalier": {
+      "sourceStand": "Mounted - Cavs, Paladins, Rangers\\Cavalier (M) Sword {Agro}-stand.png",
+      "sourceWalk": "Mounted - Cavs, Paladins, Rangers\\Cavalier (M) Sword {Agro}-walk.png",
+      "authors": [
+        "Agro"
+      ]
+    },
+    "lance_cavalier": {
+      "sourceStand": "Mounted - Cavs, Paladins, Rangers\\Cavalier (M) Lance {IS}-stand.png",
+      "sourceWalk": "Mounted - Cavs, Paladins, Rangers\\Cavalier (M) Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "axe_cavalier": {
+      "sourceStand": "Mounted - Cavs, Paladins, Rangers\\Cavalier (M) Axe {Siuloir}-stand.png",
+      "sourceWalk": "Mounted - Cavs, Paladins, Rangers\\Cavalier (M) Axe {Siuloir}-walk.png",
+      "authors": [
+        "Siuloir"
+      ]
+    },
+    "lance_pegasus": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Pegasi (F) T1 Lance {IS}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Pegasi (F) T1 Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "sword_pegasus": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Pegasi (F) T1 Helmless Sword {Sephie}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Pegasi (F) T1 Helmless Sword {Sephie}-walk.png",
+      "authors": [
+        "Sephie"
+      ]
+    },
+    "wyvern_rider": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Wyvern Rider (U) Lance {IS}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Wyvern Rider (U) Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "swordmaster": {
+      "sourceStand": "Infantry - (Swd) Myrms and Swordmasters\\Swordmaster (F) {IS}-stand.png",
+      "sourceWalk": "Infantry - (Swd) Myrms and Swordmasters\\Swordmaster (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "sniper": {
+      "sourceStand": "Infantry - (Bow) Snipers and Ballistae\\Sniper (F) {IS}-stand.png",
+      "sourceWalk": "Infantry - (Bow) Snipers and Ballistae\\Sniper (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "general_armor": {
+      "sourceStand": "Infantry - Knights, Generals, Armors\\General (U) Lance {IS}-stand.png",
+      "sourceWalk": "Infantry - Knights, Generals, Armors\\General (U) Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "sage": {
+      "sourceStand": "Magi - Nature-Type\\Sage (M) {IS}-stand.png",
+      "sourceWalk": "Magi - Nature-Type\\Sage (M) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "sage_f": {
+      "sourceStand": "Magi - Nature-Type\\Sage (F) Vanilla {IS}-stand.png",
+      "sourceWalk": "Magi - Nature-Type\\Sage (F) Vanilla {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "trueblade": {
+      "sourceStand": "Infantry - (Swd) Myrms and Swordmasters\\Trueblade (M) {Seliost1}-stand.png",
+      "sourceWalk": "Infantry - (Swd) Myrms and Swordmasters\\Trueblade (M) {Seliost1}-walk.png",
+      "authors": [
+        "Seliost1"
+      ]
+    },
+    "spartan": {
+      "sourceStand": "Infantry - (Lnc) Soldiers, Halberdiers\\Spartan (M) Lance {Der}-stand.png",
+      "sourceWalk": "Infantry - (Lnc) Soldiers, Halberdiers\\Spartan (M) Lance {Der}-walk.png",
+      "authors": [
+        "Der"
+      ]
+    },
+    "vanguard": {
+      "sourceStand": "Infantry - (Swd) Mercenaries and Heroes\\Vanguard (M) {Nuramon}-stand.png",
+      "sourceWalk": "Infantry - (Swd) Mercenaries and Heroes\\Vanguard (M) {Nuramon}-walk.png",
+      "authors": [
+        "Nuramon"
+      ]
+    },
+    "marksman": {
+      "sourceStand": "Infantry - (Bow) Snipers and Ballistae\\Marksman (F) Nuramon-style {ArcherBias}-stand.png",
+      "sourceWalk": "Infantry - (Bow) Snipers and Ballistae\\Marksman (F) Nuramon-style {ArcherBias}-walk.png",
+      "authors": [
+        "ArcherBias"
+      ]
+    },
+    "marshall": {
+      "sourceStand": "Infantry - Knights, Generals, Armors\\Marshall (U) Axe {Nuramon}-stand.png",
+      "sourceWalk": "Infantry - Knights, Generals, Armors\\Marshall (U) Axe {Nuramon}-walk.png",
+      "authors": [
+        "Nuramon"
+      ]
+    },
+    "archsage": {
+      "sourceStand": "Magi - Nature-Type\\Archsage (M) {IS}-stand.png",
+      "sourceWalk": "Magi - Nature-Type\\Archsage (M) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "bow_knight": {
+      "sourceStand": "Mounted - Cavs, Paladins, Rangers\\Ranger (M) rework {IS, UltraFenix}-stand.png",
+      "sourceWalk": "Mounted - Cavs, Paladins, Rangers\\Ranger (M) Rework {IS, UltraFenix}-walk.png",
+      "authors": [
+        "IS",
+        "UltraFenix"
+      ]
+    },
+    "bow_flier": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Wyvern Knight (U) Bow {Knabepicer, MeatofJustice, Eden}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Wyvern Knight (U) Bow {Knabepicer, MeatofJustice, Eden}-walk.png",
+      "authors": [
+        "Knabepicer",
+        "MeatofJustice",
+        "Eden"
+      ]
+    },
+    "dark_flier": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Custom Flier Harrier (F) {Ayr}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Custom Flier Harrier (F) {Ayr}-walk.png",
+      "authors": [
+        "Ayr"
+      ]
+    },
+    "malig_knight": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Malig Knight (M) Axe {Pikmin}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Malig Knight (M) Axe {Pikmin}-walk.png",
+      "authors": [
+        "Pikmin"
+      ]
+    },
+    "mage_knight": {
+      "sourceStand": "Mounted - Valks, MKs, Magi\\Mage Knight (F) {IS}-stand.png",
+      "sourceWalk": "Mounted - Valks, MKs, Magi\\Mage Knight (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "paladin": {
+      "sourceStand": "Mounted - Cavs, Paladins, Rangers\\Paladin (M) Lance {IS}-stand.png",
+      "sourceWalk": "Mounted - Cavs, Paladins, Rangers\\Paladin (M) Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "great_knight": {
+      "sourceStand": "Mounted - Cavs, Paladins, Rangers\\Great Knight (M) Axe {IS}-stand.png",
+      "sourceWalk": "Mounted - Cavs, Paladins, Rangers\\Great Knight (M) Axe {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "falcon_knight": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Pegasi (F) T2 Lance {IS}-stand.png",
+      "sourceWalk": "Mounted - Pegs, Wyverns, Griffons\\Pegasi (F) T2 Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "wyvern_lord": {
+      "sourceStand": "Mounted - Pegs, Wyverns, Griffons\\Wyvern Lord (U) Lance Male {IS}-stand.png",
+      "sourceWalk": null,
+      "authors": [
+        "IS"
+      ]
+    },
+    "lord_rapier": {
+      "sourceStand": "Lords - Vanilla and Custom\\Lord (F) Eirika Sword {IS}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom\\Lord (F) Eirika Sword {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "lord_lance": {
+      "sourceStand": "Lords - Vanilla and Custom\\Lord (M) Ephraim Lance {IS}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom\\Lord (M) Ephraim Lance {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "great_lord_ex": {
+      "sourceStand": "Lords - Vanilla and Custom\\Great Lord (F) Eirika Sword {IS}-stand.png",
+      "sourceWalk": "Lords - Vanilla and Custom\\Great Lord (F) Eirika Sword {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "assassin": {
+      "sourceStand": "Infantry - (Swd) Thieves, Rogues, Assassins\\Assassin (M) {IS}-stand.png",
+      "sourceWalk": "Infantry - (Swd) Thieves, Rogues, Assassins\\Assassin (M) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "berserker": {
+      "sourceStand": "Infantry - (Axe) Brigs, Pirates, Zerkers\\Berserker (M) Axe {IS}-stand.png",
+      "sourceWalk": "Infantry - (Axe) Brigs, Pirates, Zerkers\\Berserker (M) Axe {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "halberdier": {
+      "sourceStand": "Infantry - (Lnc) Soldiers, Halberdiers\\Halberdier (M) 2.0 {TBA}-stand.png",
+      "sourceWalk": "Infantry - (Lnc) Soldiers, Halberdiers\\Halberdier (M) 2.0 {TBA}-walk.png",
+      "authors": [
+        "TBA"
+      ]
+    },
+    "bishop": {
+      "sourceStand": "Magi - Holy-Type\\Bishop (F) {IS}-stand.png",
+      "sourceWalk": "Magi - Holy-Type\\Bishop (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "druid": {
+      "sourceStand": "Magi - Dark-Type\\Druid (F) {IS}-stand.png",
+      "sourceWalk": "Magi - Dark-Type\\Druid (F) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "dancer": {
+      "sourceStand": "Bards, Dancers, Suppliers, Misc\\Dancer (F) Larum {IS}-stand.png",
+      "sourceWalk": "Bards, Dancers, Suppliers, Misc\\Dancer (F) Larum {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "manakete_dragon": {
+      "sourceStand": "Monsters - Dragons and Special\\Manakete (F) Fae {IS}-stand.png",
+      "sourceWalk": "Monsters - Dragons and Special\\Manakete (F) Fae {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "revenant": {
+      "sourceStand": "Monsters - Basic Types\\Zombie (U) {IS}-stand.png",
+      "sourceWalk": "Monsters - Basic Types\\Zombie (U) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "bonewalker": {
+      "sourceStand": "Monsters - Basic Types\\Bonewalker (U) Bow {IS}-stand.png",
+      "sourceWalk": "Monsters - Basic Types\\Bonewalker (U) Bow {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "mauthe_doog": {
+      "sourceStand": "Monsters - Basic Types\\Wolf (U) {IS}-stand.png",
+      "sourceWalk": "Monsters - Basic Types\\Wolf (U) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "tarvos": {
+      "sourceStand": "Monsters - Basic Types\\Tarvos (M) Axe {IS}-stand.png",
+      "sourceWalk": "Monsters - Basic Types\\Tarvos (M) Axe {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "mogall": {
+      "sourceStand": "Monsters - Basic Types\\Mogall (U) {IS}-stand.png",
+      "sourceWalk": "Monsters - Basic Types\\Mogall (U) {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "necromancer": {
+      "sourceStand": "Magi - Dark-Type\\Necromancer (M) Lyon {IS}-stand.png",
+      "sourceWalk": "Magi - Dark-Type\\Necromancer (M) Lyon {IS}-walk.png",
+      "authors": [
+        "IS"
+      ]
+    },
+    "demon_king": {
+      "sourceStand": "Monsters - Dragons and Special\\Demon King (U) Stationary {IS}-stand.png",
+      "sourceWalk": null,
+      "authors": [
+        "IS"
+      ]
+    },
+    "extra_class_001": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Arch Knight (M) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Arch Knight (M) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_002": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Archer (U) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Archer (U) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_003": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Axe Armor (U) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Axe Armor (U) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_004": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Axe Fighter (U) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Axe Fighter (U) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_005": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Axe Knight (M) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Axe Knight (M) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_006": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Axe Soldier (U) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Axe Soldier (U) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_007": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Barbarian (M) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Barbarian (M) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_008": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Bard (U) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Bard (U) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_009": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Baron (U) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Baron (U) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_010": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Bishop (U) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Bishop (U) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_011": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Bow Armor (U) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Bow Armor (U) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_012": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Bow Fighter (F) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Bow Fighter (F) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_013": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Bow Fighter (M) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Bow Fighter (M) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_014": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Bow Knight (U) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Bow Knight (U) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_015": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Brigand (M) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Brigand (M) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_016": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Cavalier (M) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Cavalier (M) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_017": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Civilian (M) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Civilian (M) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_018": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Dark Bishop (U) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Dark Bishop (U) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    },
+    "extra_class_019": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Dark Mage (U) {Norikins}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Dark Mage (U) {Norikins}-walk.png",
+      "authors": [
+        "Norikins"
+      ]
+    },
+    "extra_class_020": {
+      "sourceStand": "[AB] FE4 Map Sprites\\Dark Prince (M) {Stephano, Zane}-stand.png",
+      "sourceWalk": "[AB] FE4 Map Sprites\\Dark Prince (M) {Stephano, Zane}-walk.png",
+      "authors": [
+        "Stephano",
+        "Zane"
+      ]
+    }
+  },
+  "portraits": {
+    "portrait_001": [
+      "Kanna",
+      "ZessDynamite"
+    ],
+    "portrait_002": [
+      "Lonkfromcalifornia"
+    ],
+    "portrait_003": [
+      "Garytop"
+    ],
+    "portrait_004": [
+      "Garytop"
+    ],
+    "portrait_005": [
+      "Garytop"
+    ],
+    "portrait_006": [
+      "Alice",
+      "Plant Academy"
+    ],
+    "portrait_007": [
+      "Garytop"
+    ],
+    "portrait_008": [
+      "Cygnus"
+    ],
+    "portrait_009": [
+      "Garytop"
+    ],
+    "portrait_010": [
+      "TheGreatNothing"
+    ],
+    "portrait_011": [
+      "TheGreatNothing"
+    ],
+    "portrait_012": [
+      "Cygnus"
+    ],
+    "portrait_013": [
+      "Garytop"
+    ],
+    "portrait_014": [
+      "Garytop"
+    ],
+    "portrait_015": [
+      "Garytop"
+    ],
+    "portrait_016": [
+      "Garytop"
+    ],
+    "portrait_017": [
+      "Garytop"
+    ],
+    "portrait_018": [
+      "Garytop"
+    ],
+    "portrait_019": [
+      "Kanna"
+    ],
+    "portrait_020": [
+      "Wasdye"
+    ],
+    "portrait_021": [
+      "Wasdye"
+    ],
+    "portrait_022": [
+      "Wasdye"
+    ],
+    "portrait_023": [
+      "Wasdye"
+    ],
+    "portrait_024": [
+      "tiltowait"
+    ],
+    "portrait_025": [
+      "tiltowait"
+    ],
+    "portrait_026": [
+      "tiltowait"
+    ],
+    "portrait_027": [
+      "Wasdye"
+    ],
+    "portrait_028": [
+      "Wasdye"
+    ],
+    "portrait_029": [],
+    "portrait_030": [
+      "Garytop"
+    ],
+    "portrait_031": [
+      "Wasdye"
+    ],
+    "portrait_032": [
+      "Wasdye"
+    ],
+    "portrait_033": [
+      "Wasdye"
+    ],
+    "portrait_034": [
+      "Wasdye"
+    ],
+    "portrait_035": [
+      "Exca"
+    ],
+    "portrait_036": [
+      "LaurentLacroix"
+    ],
+    "portrait_037": [
+      "MeatOfJustice"
+    ],
+    "portrait_038": [
+      "Melia"
+    ],
+    "portrait_039": [
+      "Melia"
+    ],
+    "portrait_040": [
+      "Melia"
+    ],
+    "portrait_mc_mercenary": [
+      "DarkJaden"
+    ],
+    "portrait_cormag_veteran": [
+      "Momin"
+    ],
+    "portrait_celeste": [
+      "Nuramon",
+      "Plant_Academy"
+    ],
+    "portrait_tessa": [
+      "Spoon_Rhythm",
+      "Teelvade",
+      "UltraFenix"
+    ],
+    "portrait_valeria": [
+      "DarkJaden"
+    ],
+    "portrait_rhea": [
+      "NickT",
+      "Stitch"
+    ],
+    "portrait_sera": [
+      "Wasdye"
+    ],
+    "portrait_iris": [
+      "DarkJaden"
+    ],
+    "portrait_en_bandit": [],
+    "portrait_en_merc": [
+      "Lenh"
+    ],
+    "portrait_en_cav": [
+      "MeteorSR23"
+    ],
+    "portrait_en_archer": [
+      "SSHX"
+    ],
+    "portrait_en_armour": [
+      "SSHX"
+    ],
+    "portrait_en_mage": [
+      "Glaceo"
+    ],
+    "portrait_en_valter": [
+      "SadPoro"
+    ],
+    "portrait_en_glen": [
+      "Nuramon"
+    ]
+  },
+  "battleBgs": {
+    "07": [
+      "7743"
+    ],
+    "08": [
+      "7743"
+    ],
+    "bg17": [
+      "7743"
+    ],
+    "bg18": [
+      "7743"
+    ],
+    "bg19": [
+      "7743"
+    ],
+    "bg1a": [
+      "7743"
+    ],
+    "bg1c": [
+      "7743"
+    ],
+    "bg41": [
+      "7743"
+    ],
+    "bg45": [
+      "7743"
+    ],
+    "bg48": [
+      "7743"
+    ],
+    "bg4b": [
+      "7743"
+    ],
+    "bg4c": [
+      "7743"
+    ],
+    "bg50": [
+      "7743"
+    ],
+    "bg51": [
+      "7743"
+    ],
+    "bg52": [
+      "7743"
+    ],
+    "bg60": [
+      "7743"
+    ],
+    "bg61": [
+      "7743"
+    ],
+    "bg62": [
+      "7743"
+    ],
+    "bg63": [
+      "7743"
+    ],
+    "bg64": [
+      "7743"
+    ],
+    "bg66": [
+      "7743"
+    ],
+    "bg67": [
+      "7743"
+    ],
+    "bg68": [
+      "7743"
+    ],
+    "bg69": [
+      "7743"
+    ],
+    "bg6b": [
+      "7743"
+    ],
+    "bg6c": [
+      "7743"
+    ],
+    "bg6d": [
+      "7743"
+    ],
+    "bg6e": [
+      "7743"
+    ],
+    "bg6f": [
+      "7743"
+    ],
+    "bg70": [
+      "7743"
+    ]
+  },
+  "sceneBgs": {
+    "village_fire": [
+      "IS"
+    ],
+    "guild_tavern": [
+      "IS"
+    ],
+    "camp_forest": [
+      "IS"
+    ],
+    "camp_night": [
+      "IS"
+    ],
+    "camp_sunset": [
+      "IS"
+    ],
+    "plains_road": [
+      "IS"
+    ],
+    "plains_sunset": [
+      "IS"
+    ],
+    "cathedral": [
+      "IS"
+    ],
+    "fort_outside": [
+      "IS"
+    ],
+    "fort_inside": [
+      "IS"
+    ],
+    "town_gate": [
+      "IS"
+    ],
+    "castle_hall": [
+      "IS"
+    ],
+    "dark_citadel": [
+      "IS"
+    ],
+    "ruins_fog": [
+      "IS"
+    ],
+    "fireplace_inn": [
+      "IS"
+    ]
+  },
+  "closeupAnims": {
+    "archer": [],
+    "archsage": [],
+    "assassin": [],
+    "axe_cavalier": [],
+    "berserker": [],
+    "bishop": [],
+    "bonewalker": [],
+    "bow_flier": [],
+    "bow_knight": [],
+    "brawler_unarmed": [],
+    "dancer": [],
+    "dark_flier": [],
+    "demon_king": [],
+    "druid": [],
+    "falcon_knight": [],
+    "fighter_axe": [],
+    "general_armor": [],
+    "great_knight": [],
+    "great_lord_ex": [],
+    "halberdier": [],
+    "lance_cavalier": [],
+    "lance_pegasus": [],
+    "lord_lance": [],
+    "lord_rapier": [],
+    "mage_knight": [],
+    "mage_novice": [],
+    "malig_knight": [],
+    "manakete_dragon": [],
+    "marksman": [],
+    "marshall": [],
+    "mauthe_doog": [],
+    "mogall": [],
+    "myrmidon": [],
+    "necromancer": [],
+    "paladin": [],
+    "revenant": [],
+    "sage": [],
+    "sage_f": [],
+    "sniper": [],
+    "soldier_lance": [],
+    "spartan": [],
+    "sword_cavalier": [],
+    "sword_pegasus": [],
+    "swordmaster": [],
+    "tarvos": [],
+    "trueblade": [],
+    "vanguard": [],
+    "wyvern_lord": [],
+    "wyvern_rider": []
+  },
+  "bgmTracks": {
+    "reminiscence": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "companions": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "tavern_camp": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "camp_night": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "distant_travels": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "battle_normal": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "battle_clash": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "boss_valeria": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "final_boss": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "recruit_ally": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "precious_things": [
+      "Klokinator FE-Repo-Music Community"
+    ],
+    "ending_peaceful": [
+      "Klokinator FE-Repo-Music Community"
+    ]
+  },
+  "icons": {
+    "anew": [],
+    "aquarius_shard": [],
+    "aries_shard": [],
+    "armorslayer": [],
+    "arrowspate": [],
+    "aum_fragment": [],
+    "aum": [],
+    "aura": [],
+    "barrier": [],
+    "binding_shield": [],
+    "bishop_s_ring": [],
+    "blizzard": [],
+    "bolganone": [],
+    "boots": [],
+    "bridge_key": [],
+    "broken_axe": [],
+    "broken_bow": [],
+    "broken_lance": [],
+    "broken_sword": [],
+    "cancer_shard": [],
+    "capricorn_shard": [],
+    "chest_key": [],
+    "cutting_gale": [],
+    "dark_breath": [],
+    "darksphere": [],
+    "devil_axe": [],
+    "devil_sword": [],
+    "divinestone": [],
+    "door_key": [],
+    "dracoshield": [],
+    "dulam": [],
+    "earthstone": [],
+    "elfire": [],
+    "excalibur": [],
+    "falchion": [],
+    "fire_breath": [],
+    "fire_emblem": [],
+    "fire": [],
+    "firestone": [],
+    "fog_breath": [],
+    "fortify": [],
+    "gemini_shard": [],
+    "geosphere": [],
+    "geosphere_044": [],
+    "goddess_icon": [],
+    "gradivus": [],
+    "hammerne": [],
+    "hand_axe": [],
+    "heal": [],
+    "hero_crest": [],
+    "hoistflamme": [],
+    "ice_breath": [],
+    "icestone": [],
+    "imhullu": [],
+    "iote_s_shield": [],
+    "iron_axe": [],
+    "iron_bow": [],
+    "iron_lance": [],
+    "iron_sword": [],
+    "javelin": [],
+    "killer_bow": [],
+    "killer_lance": [],
+    "killing_edge": [],
+    "knight_crest": [],
+    "ladyblade": [],
+    "leo_shard": [],
+    "levin_sword": [],
+    "libra_shard": [],
+    "lifesphere": [],
+    "lightsphere": [],
+    "magestone": [],
+    "manual": [],
+    "master_sword": [],
+    "mend": [],
+    "mercurius": [],
+    "meteor": [],
+    "nosferatu": [],
+    "orion_s_bolt": [],
+    "pachyderm": [],
+    "parthia": [],
+    "physic": [],
+    "pisces_shard": [],
+    "power_ring": [],
+    "pure_water": [],
+    "rapier": [],
+    "recover": [],
+    "rescue": [],
+    "ridersbane": [],
+    "saggitarius_shard": [],
+    "scorpio_shard": [],
+    "secret_book": [],
+    "seraph_robe": [],
+    "shadowstone": [],
+    "silence": [],
+    "silver_axe": [],
+    "silver_bow": [],
+    "silver_card": [],
+    "silver_key": [],
+    "silver_lance": [],
+    "silver_sword": [],
+    "skydrake_whip": [],
+    "slim_lance": [],
+    "speed_ring": [],
+    "starlight": [],
+    "starsphere": [],
+    "steel_axe": [],
+    "steel_bow": [],
+    "steel_lance": [],
+    "steel_sword": [],
+    "stonehoist": [],
+    "swarm": [],
+    "swordslayer": [],
+    "talisman": [],
+    "taurus_shard": [],
+    "thief": [],
+    "thoron": [],
+    "thunder": [],
+    "thunderbolt": [],
+    "unlock": [],
+    "vip_card": []
+  }
+}
